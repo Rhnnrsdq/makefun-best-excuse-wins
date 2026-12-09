@@ -1,7 +1,7 @@
 import os
 import sys
 
-LINE = "I had it done Thursday, but my dad read it over my shoulder and said \"interesting,\" and I've been rewriting it ever since."
+LINE = "It was finished Thursday, but my dad read it over my shoulder and said \"hm,\" and I've been rewriting it for nine days."
 
 
 def main():
